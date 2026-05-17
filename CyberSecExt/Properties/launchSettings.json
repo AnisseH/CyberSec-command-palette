@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "CyberSecExt (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "CyberSecExt (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
